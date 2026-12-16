@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "sphere",
+      "conclusion": "Restricting to the unit sphere in three real coordinates gives the required source. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "Restricting to the unit sphere in three real coordinates gives the required source.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "smooth",
+      "conclusion": "The ambient smooth map restricts to a smooth map on the compact sphere. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "The ambient smooth map restricts to a smooth map on the compact sphere.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "tangent",
+      "conclusion": "Orthogonality to the radius describes exactly the kernel test on tangent vectors. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "Orthogonality to the radius describes exactly the kernel test on tangent vectors.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "ambient",
+      "conclusion": "Four real coordinates describe the punctured ambient four sphere. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "Four real coordinates describe the punctured ambient four sphere.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "complement",
+      "conclusion": "The subtype excludes exactly the image of the unit sphere and carries the complement topology. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "The subtype excludes exactly the image of the unit sphere and carries the complement topology.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unknotted sphere has cyclic complement group and fails the required word condition.",
+      "clause": "word",
+      "conclusion": "The predicate tests identity on finite lists of signed generators and denies a decision algorithm. One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "definitions": "The predicate tests identity on finite lists of signed generators and denies a decision algorithm.",
+      "dependencies": "A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff.",
+      "hypotheses": "The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding.",
+      "nonvacuity": "The equatorial sphere admits the required smooth map and injectivity, independently of its group.",
+      "quantifiers": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist.",
+      "scope_and_credit": "The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ca66276a11068f05620e0b3f9cdd6e80252fd68620e1443b93857b649d663baa",
+  "repository": "lean4human/L4H-20261216-111524-3356-TwoKnotComplementWithUnsolvableWordProblem",
+  "reviewer_operation": "site-review-ntm_qUAEtHYjHbFovBrGdqNkZv0GFoExj7PbgbmIgQA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "One embedding, a complement basepoint and one finite generating tuple with an undecidable identity language must coexist. The derivative is tested only on the tangent plane. Together with injectivity and compactness this gives a smooth embedding. A point outside the sphere gives a stereographic chart. Removing it preserves fundamental groups in dimension four by general position. Smooth extension from the unit sphere uses a tubular neighborhood and cutoff. The 2010 question on page 167 and Gordon Conjecture 1.6 concern genus zero. Theorem 1.3 only supplies genus eighteen.",
+  "source_digest": "1f60dcf1f2882ae544325a0b2209c77f20ed39814893d0f5e89ad858cf4e3c71",
+  "target_id": "proposition"
+}
