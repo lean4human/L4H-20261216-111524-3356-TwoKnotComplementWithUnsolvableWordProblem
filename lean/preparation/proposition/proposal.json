@@ -1,0 +1,107 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$ S^2 $",
+      "id": "sphere",
+      "lean_fragment": "Set.InjOn f (Metric.sphere 0 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "smooth/PL embedding",
+      "id": "smooth",
+      "lean_fragment": "ContDiff ℝ ∞ f",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "embedding",
+      "id": "tangent",
+      "lean_fragment": "⟪x, v⟫ = 0 → fderiv ℝ f x v = 0 → v = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ S^4 $",
+      "id": "ambient",
+      "lean_fragment": "f : E37237 3 → E37237 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fundamental group of the complement",
+      "id": "complement",
+      "lean_fragment": "FundamentalGroup ↥((f '' Metric.sphere 0 1)ᶜ) x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unsolvable word problem",
+      "id": "word",
+      "lean_fragment": "¬ ComputablePred (fun w => eval37237 s w = 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e4bfa34eb924c97b1cfa29e8d5a93bf704da1cd5",
+  "reading": {
+    "en": {
+      "contribution": "Can undecidability occur already for a knotted sphere?",
+      "credit": "The Garden credits Gordon. Gordon records the precise two-knot conjecture of González-Acuña, Gordon and Simon. His genus-eighteen construction concerns a different surface.",
+      "motivation": "Known positive-genus examples leave the sphere case open.",
+      "statement": "Is there a smooth embedding of $S^2$ in $S^4$ whose complement has a fundamental group with undecidable word problem?",
+      "title": "Can a two-knot group have an unsolvable word problem?"
+    },
+    "zh": {
+      "contribution": "当被嵌入的曲面是球面时，能否出现不可判定性？",
+      "credit": "题库署名 Gordon。Gordon 在文中列出 González-Acuña、Gordon 与 Simon 的二结猜想。他的亏格十八构造涉及另一种曲面。",
+      "motivation": "已有的正亏格例子仍留下球面情形。",
+      "statement": "是否存在光滑嵌入 $S^2\\hookrightarrow S^4$，使其补空间的基本群具有不可解的字问题？",
+      "title": "二结群能否有不可解的字问题？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-111524-3356-TwoKnotComplementWithUnsolvableWordProblem",
+  "review_scope": {
+    "boundary_cases": "Only the restriction to the unit sphere must be an embedding. The radial derivative is unrestricted. A point outside the image always exists by dimension.",
+    "correspondence": {
+      "conclusion": "The complement or domain has a basepoint whose group admits a finite generating tuple with a noncomputable identity test.",
+      "correspondence": "The tangent plane is the orthogonal complement of the radius vector. The differential is injective there. An injective immersion of a compact sphere is an embedding. A smooth map on the sphere extends into an annulus by radial projection and then to the ambient vector space by a cutoff supported in that annulus.",
+      "definitions": "The signed letters refer to a finite tuple of group elements. List product evaluates a word, with the empty word evaluating to one. Surjectivity of word evaluation ensures generation. A total decision procedure must recognize exactly the words evaluating to one.",
+      "hypotheses": "Use the standard smooth spheres, equivalently the locally flat piecewise linear convention for two-knots. Test identity of words over a fixed finite generating tuple and its inverses.",
+      "reviewer": "site-review-ntm_qUAEtHYjHbFovBrGdqNkZv0GFoExj7PbgbmIgQA",
+      "scope": "Puncture the ambient sphere away from the image and use stereographic coordinates. Restoring that point leaves the fundamental group unchanged by van Kampen, since a punctured four-ball is simply connected. Conversely a compact embedded sphere in Euclidean four-space misses the point at infinity. The locally flat PL interpretation follows Gordon's explicit convention.",
+      "source_statement": "Is there a smooth embedding of $S^2$ in $S^4$ whose complement has a fundamental group with undecidable word problem?"
+    },
+    "dependencies": "Mathlib fundamental groups and computable predicates on lists of finite indices with signs. Use real Euclidean spaces and Fréchet derivatives.",
+    "domains": "Use the standard smooth spheres, equivalently the locally flat piecewise linear convention for two-knots. Test identity of words over a fixed finite generating tuple and its inverses.",
+    "nonvacuity": "The coordinate sphere in a three-plane gives a smooth example of the embedding hypothesis with cyclic complement group.",
+    "preparer": "site-publication-e4bfa34eb924c97b1cfa29e8d5a93bf704da1cd5",
+    "reviewer": "site-review-ntm_qUAEtHYjHbFovBrGdqNkZv0GFoExj7PbgbmIgQA",
+    "source_sha256": "1f60dcf1f2882ae544325a0b2209c77f20ed39814893d0f5e89ad858cf4e3c71",
+    "target_digest": "47a0f9f53b83034289eefbe81193a0817acad987e8b1e2f723c2605c1ad5dda6"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Francisco González-Acuña",
+      "Cameron McA. Gordon",
+      "Jonathan Simon"
+    ],
+    "locator": "Open Problem Garden, node 37237, Problem",
+    "path": "README.md",
+    "prior_credit": "The Garden credits Gordon. Gordon records the precise two-knot conjecture of González-Acuña, Gordon and Simon. His genus-eighteen construction concerns a different surface.",
+    "revision": "e4bfa34eb924c97b1cfa29e8d5a93bf704da1cd5",
+    "sha256": "1f60dcf1f2882ae544325a0b2209c77f20ed39814893d0f5e89ad858cf4e3c71"
+  },
+  "source_digest": "1f60dcf1f2882ae544325a0b2209c77f20ed39814893d0f5e89ad858cf4e3c71",
+  "sources": {
+    "README.md": {
+      "sha256": "1f60dcf1f2882ae544325a0b2209c77f20ed39814893d0f5e89ad858cf4e3c71"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Calculus.ContDiff.Defs\nimport Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Computability.RE\n\ndef eval37237 {G : Type} [Group G] {k : ℕ} (s : Fin k → G)\n    (w : List (Fin k × Bool)) : G :=\n  (w.map fun i => if i.2 then s i.1 else (s i.1)⁻¹).prod\n\ndef bad37237 (G : Type) [Group G] : Prop :=\n  ∃ (k : ℕ) (s : Fin k → G),\n    (∀ g : G, ∃ w, eval37237 s w = g) ∧\n    ¬ ComputablePred (fun w => eval37237 s w = 1)\n\nopen scoped ContDiff RealInnerProductSpace\n\nabbrev E37237 (d : ℕ) := EuclideanSpace ℝ (Fin d)\n\ndef wishpool_target_prop : Prop :=\n  ∃ f : E37237 3 → E37237 4, ContDiff ℝ ∞ f ∧\n    Set.InjOn f (Metric.sphere 0 1) ∧\n    (∀ x, ‖x‖ = 1 → ∀ v, ⟪x, v⟫ = 0 → fderiv ℝ f x v = 0 → v = 0) ∧\n    ∃ x : ↥((f '' Metric.sphere 0 1)ᶜ),\n      bad37237 (FundamentalGroup ↥((f '' Metric.sphere 0 1)ᶜ) x)",
+    "state": "preparing",
+    "target_digest": "47a0f9f53b83034289eefbe81193a0817acad987e8b1e2f723c2605c1ad5dda6"
+  },
+  "target_id": "proposition"
+}
